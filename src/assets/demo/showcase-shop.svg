@@ -1,0 +1,72 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shop-bg" x1="140" y1="60" x2="1280" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B6EA8"/>
+      <stop offset="1" stop-color="#16A3D9"/>
+    </linearGradient>
+    <linearGradient id="shop-card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E5F6FF"/>
+    </linearGradient>
+    <linearGradient id="shop-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <filter id="shop-shadow" x="-30%" y="-30%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#03263A" flood-opacity="0.22"/>
+    </filter>
+    <filter id="shop-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#shop-bg)"/>
+  <circle cx="260" cy="170" r="160" fill="#7ED7FF" fill-opacity="0.36" filter="url(#shop-blur)"/>
+  <circle cx="1180" cy="730" r="210" fill="#FFD08A" fill-opacity="0.28" filter="url(#shop-blur)"/>
+
+  <g filter="url(#shop-shadow)">
+    <rect x="120" y="150" width="700" height="590" rx="34" fill="url(#shop-card)"/>
+    <rect x="120" y="150" width="700" height="74" rx="34" fill="#0A4D72"/>
+    <circle cx="178" cy="188" r="9" fill="#CCEEFF"/>
+    <circle cx="210" cy="188" r="9" fill="#AEE3FF"/>
+    <circle cx="242" cy="188" r="9" fill="#84D2FB"/>
+    <rect x="282" y="171" width="494" height="34" rx="17" fill="#EAF9FF"/>
+
+    <rect x="162" y="274" width="290" height="184" rx="22" fill="white"/>
+    <rect x="186" y="304" width="142" height="14" rx="7" fill="#0A87CA" fill-opacity="0.62"/>
+    <rect x="186" y="330" width="224" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="186" y="350" width="198" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="186" y="382" width="128" height="48" rx="12" fill="url(#shop-accent)"/>
+
+    <rect x="486" y="274" width="290" height="184" rx="22" fill="white"/>
+    <rect x="510" y="304" width="146" height="14" rx="7" fill="#0A87CA" fill-opacity="0.62"/>
+    <rect x="510" y="330" width="220" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="510" y="350" width="194" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="510" y="382" width="126" height="48" rx="12" fill="#0A87CA"/>
+
+    <rect x="162" y="488" width="614" height="212" rx="22" fill="white"/>
+    <rect x="186" y="520" width="190" height="16" rx="8" fill="#0A87CA" fill-opacity="0.62"/>
+    <rect x="186" y="548" width="548" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="186" y="568" width="510" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="186" y="604" width="172" height="64" rx="16" fill="url(#shop-accent)"/>
+    <rect x="378" y="604" width="172" height="64" rx="16" fill="#0A87CA"/>
+    <rect x="570" y="604" width="164" height="64" rx="16" fill="#EAF8FF"/>
+  </g>
+
+  <g filter="url(#shop-shadow)">
+    <rect x="850" y="122" width="360" height="684" rx="44" fill="#083A57"/>
+    <rect x="874" y="158" width="312" height="618" rx="30" fill="#F4FCFF"/>
+    <rect x="908" y="248" width="244" height="130" rx="20" fill="white"/>
+    <rect x="932" y="282" width="142" height="14" rx="7" fill="#0A87CA" fill-opacity="0.62"/>
+    <rect x="932" y="308" width="198" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="908" y="410" width="244" height="130" rx="20" fill="white"/>
+    <rect x="932" y="444" width="146" height="14" rx="7" fill="#0A87CA" fill-opacity="0.62"/>
+    <rect x="932" y="470" width="194" height="10" rx="5" fill="#53B3E2" fill-opacity="0.42"/>
+    <rect x="908" y="572" width="244" height="70" rx="16" fill="url(#shop-accent)"/>
+  </g>
+
+  <g>
+    <rect x="958" y="58" width="144" height="56" rx="28" fill="#FFFFFF" fill-opacity="0.2" stroke="#D5F2FF" stroke-opacity="0.6"/>
+    <text x="990" y="94" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#F0FBFF">SHOP</text>
+  </g>
+</svg>

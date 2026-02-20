@@ -1,0 +1,65 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="60" x2="1100" y2="1140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0369A1"/>
+      <stop offset="1" stop-color="#0A84C5"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F2FBFF"/>
+      <stop offset="1" stop-color="#D7F1FF"/>
+    </linearGradient>
+    <linearGradient id="device" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCF2FF"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#04273B" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="150" cy="190" r="170" fill="#8ED9FF" fill-opacity="0.35" filter="url(#blur)"/>
+  <circle cx="1020" cy="170" r="145" fill="#A9E5FF" fill-opacity="0.27" filter="url(#blur)"/>
+  <circle cx="980" cy="980" r="240" fill="#BDEEFF" fill-opacity="0.23" filter="url(#blur)"/>
+
+  <g opacity="0.3">
+    <path d="M120 760C245 648 440 650 560 754C680 858 852 862 980 752" stroke="#DFF6FF" stroke-width="12" stroke-linecap="round"/>
+    <path d="M164 868C278 776 454 776 566 872C678 968 858 978 1022 866" stroke="#EAF9FF" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="250" y="250" width="700" height="690" rx="42" fill="url(#panel)"/>
+    <rect x="282" y="286" width="636" height="72" rx="20" fill="#0A75B0"/>
+    <circle cx="326" cy="322" r="10" fill="#D6F4FF"/>
+    <circle cx="358" cy="322" r="10" fill="#BDEBFF"/>
+    <circle cx="390" cy="322" r="10" fill="#A5E2FF"/>
+    <rect x="320" y="404" width="320" height="468" rx="34" fill="url(#device)"/>
+    <rect x="342" y="440" width="276" height="66" rx="14" fill="#E4F6FF"/>
+    <rect x="364" y="464" width="152" height="14" rx="7" fill="#0A86C9" fill-opacity="0.6"/>
+    <rect x="342" y="526" width="276" height="66" rx="14" fill="#E4F6FF"/>
+    <rect x="364" y="550" width="184" height="14" rx="7" fill="#3EA8DE" fill-opacity="0.5"/>
+    <rect x="342" y="612" width="276" height="66" rx="14" fill="#E4F6FF"/>
+    <rect x="364" y="636" width="128" height="14" rx="7" fill="#3EA8DE" fill-opacity="0.5"/>
+    <rect x="342" y="712" width="276" height="66" rx="16" fill="#0A86C9"/>
+
+    <rect x="666" y="430" width="220" height="242" rx="24" fill="#0A75B0"/>
+    <rect x="686" y="468" width="180" height="16" rx="8" fill="#CDEFFF"/>
+    <rect x="686" y="502" width="146" height="12" rx="6" fill="#B9E8FF" fill-opacity="0.9"/>
+    <rect x="686" y="532" width="166" height="12" rx="6" fill="#B9E8FF" fill-opacity="0.9"/>
+    <rect x="686" y="564" width="124" height="12" rx="6" fill="#B9E8FF" fill-opacity="0.9"/>
+
+    <circle cx="760" cy="760" r="76" fill="#EAF9FF"/>
+    <path d="M760 724C781 724 798 741 798 762V786H722V762C722 741 739 724 760 724Z" fill="#0A86C9"/>
+    <circle cx="760" cy="704" r="24" fill="#0A86C9"/>
+  </g>
+
+  <g>
+    <rect x="92" y="106" width="240" height="74" rx="37" fill="#FFFFFF" fill-opacity="0.2" stroke="#D9F4FF" stroke-opacity="0.5"/>
+    <text x="212" y="154" text-anchor="middle" font-family="iran-sans-700, IRANSans, Tahoma, sans-serif" font-size="30" font-weight="700" fill="#ECFAFF">ورود به حساب</text>
+    <rect x="824" y="1010" width="224" height="74" rx="37" fill="#FFFFFF" fill-opacity="0.2" stroke="#D9F4FF" stroke-opacity="0.5"/>
+    <text x="936" y="1058" text-anchor="middle" font-family="iran-sans-700, IRANSans, Tahoma, sans-serif" font-size="26" font-weight="700" fill="#ECFAFF">خوش برگشتی</text>
+  </g>
+</svg>
